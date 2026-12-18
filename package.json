@@ -1,0 +1,36 @@
+{
+  "name": "javascript-algorithms-lab",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "jest ./src",
+    "test:watch": "jest --watch ./src",
+    "lint": "eslint ./src",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aleksei-Uzin/javascript-algorithms-lab.git"
+  },
+  "keywords": [],
+  "author": "Aleksei Uzin <aleksei.uzin@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Aleksei-Uzin/javascript-algorithms-lab/issues"
+  },
+  "homepage": "https://github.com/Aleksei-Uzin/javascript-algorithms-lab#readme",
+  "devDependencies": {
+    "@babel/core": "8.1.8",
+    "@babel/preset-env": "8.1.5",
+    "@eslint/js": "10.0.1",
+    "babel-jest": "30.5.2",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
+    "globals": "17.15.0",
+    "jest": "30.5.2",
+    "prettier": "3.10.3"
+  }
+}
